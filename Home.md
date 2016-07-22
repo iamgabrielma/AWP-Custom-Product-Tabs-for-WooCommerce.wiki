@@ -4,7 +4,7 @@ WC: WooCommerce
 WP: WordPress
 AWP: AlmondWP
 
-Current WIP version: `[DEV 0.0.2] Almond Custom Product Tabs`
+Current WIP version: `[DEV 0.0.3] Almond Custom Product Tabs`
 Credentials:
 http://localhost/wordpress-core/build/wp-admin
 root
